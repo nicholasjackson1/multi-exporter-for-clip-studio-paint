@@ -1,0 +1,81 @@
+__pycache__/
+*.pyc
+.venv/
+logs/jobs/*
+!logs/jobs/.gitkeep
+tests/local_samples.json
+
+# Local migration evidence, artwork and runtime data
+.local/
+/webview/
+logs/
+tmp-debug*/
+tmp-*.clip
+*.clip
+*.psd
+*.psb
+
+# Agent work-in-progress notes (contain local paths)
+.claude/
+scripts/e2e-work/
+
+# Purchased third-party design pack (licensed, not for redistribution)
+Design/
+
+# Build output and packaging
+build/
+dist/
+*.egg-info/
+*.spec
+!packaging/clip-exporter.spec
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+node_modules/
+
+# Installers and archives
+*.exe
+*.msi
+*.msix
+*.dmg
+*.pkg
+*.zip
+*.7z
+*.rar
+
+# Exported images and large artwork
+exports/
+output/
+outputs/
+*.tif
+*.tiff
+*.exr
+*.kra
+*.webp
+*.png
+*.jpg
+*.jpeg
+!docs/screenshot.png
+# (add `!path/to/file.png` here if a small image must be committed)
+
+# Passwords, keys and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+secrets.*
+credentials*.json
+*.token
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

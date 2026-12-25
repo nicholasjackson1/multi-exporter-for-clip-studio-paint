@@ -1,0 +1,5 @@
+Flask>=3.0.0,<4
+Pillow>=10.0.0
+scipy>=1.11
+# Pinned: the Curves support and color checks are validated against this version (see docs/TECHNICAL.md).
+psd-tools[composite]==1.19.0

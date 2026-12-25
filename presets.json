@@ -1,0 +1,108 @@
+{
+  "psd_only": {
+    "formats": [
+      "psd"
+    ],
+    "workers": null,
+    "jpeg_quality": 90,
+    "dpi": 300,
+    "use_source_dpi": false,
+    "overwrite": false,
+    "blank_psd_preview": false,
+    "layered_psd": true,
+    "continue_on_error": true,
+    "allow_large_file_parallelism": false,
+    "recursive": true,
+    "mirror_tree": true,
+    "description": "Layered PSD for editing workflows."
+  },
+  "preview_bundle": {
+    "formats": [
+      "psd",
+      "png",
+      "jpeg"
+    ],
+    "workers": null,
+    "jpeg_quality": 90,
+    "dpi": 300,
+    "use_source_dpi": false,
+    "overwrite": false,
+    "blank_psd_preview": false,
+    "layered_psd": true,
+    "continue_on_error": true,
+    "allow_large_file_parallelism": false,
+    "recursive": true,
+    "mirror_tree": true,
+    "description": "Layered PSD plus PNG and JPEG previews."
+  },
+  "print_bundle": {
+    "formats": [
+      "psd",
+      "tiff",
+      "pdf"
+    ],
+    "workers": null,
+    "jpeg_quality": 90,
+    "dpi": 300,
+    "use_source_dpi": false,
+    "overwrite": false,
+    "blank_psd_preview": false,
+    "layered_psd": true,
+    "continue_on_error": true,
+    "allow_large_file_parallelism": false,
+    "recursive": true,
+    "mirror_tree": true,
+    "description": "Layered PSD plus TIFF and PDF production files."
+  },
+  "large_clip_safe": {
+    "formats": [
+      "psd"
+    ],
+    "workers": 1,
+    "jpeg_quality": 90,
+    "dpi": 300,
+    "use_source_dpi": true,
+    "overwrite": false,
+    "blank_psd_preview": true,
+    "layered_psd": true,
+    "continue_on_error": true,
+    "allow_large_file_parallelism": false,
+    "recursive": true,
+    "mirror_tree": true,
+    "description": "Single-worker PSD settings intended to reduce memory pressure on large files."
+  },
+  "JPEG 300 100 Percent": {
+    "formats": [
+      "jpeg"
+    ],
+    "workers": null,
+    "jpeg_quality": 100,
+    "dpi": 300,
+    "use_source_dpi": false,
+    "overwrite": false,
+    "blank_psd_preview": false,
+    "layered_psd": true,
+    "continue_on_error": true,
+    "allow_large_file_parallelism": false,
+    "recursive": true,
+    "mirror_tree": true,
+    "description": ""
+  },
+  "PSD Only": {
+    "formats": [
+      "psd"
+    ],
+    "workers": null,
+    "jpeg_quality": 90,
+    "dpi": 300,
+    "use_source_dpi": true,
+    "overwrite": false,
+    "blank_psd_preview": false,
+    "layered_psd": true,
+    "continue_on_error": true,
+    "allow_large_file_parallelism": false,
+    "recursive": true,
+    "mirror_tree": true,
+    "description": ""
+  }
+}

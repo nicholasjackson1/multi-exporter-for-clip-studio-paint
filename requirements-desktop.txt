@@ -1,0 +1,4 @@
+# Extra packages for the desktop window and for building the .exe.
+-r requirements.txt
+pywebview>=6.0,<7
+pyinstaller>=6.10,<7

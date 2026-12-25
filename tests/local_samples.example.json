@@ -1,0 +1,8 @@
+{
+  "sample_single": "C:/path/to/sample.clip",
+  "sample_folder": "C:/path/to/clip-folder",
+  "output_folder": "C:/path/to/output-folder",
+  "native_fidelity": [
+    {"clips": "C:/path/to/clip-folder", "natives": "C:/path/to/clip-studio-exports"}
+  ]
+}

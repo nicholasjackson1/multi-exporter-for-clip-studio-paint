@@ -1,0 +1,46 @@
+name: Windows tests and app build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: python -m pip install -r requirements-desktop.txt
+      - name: Tests
+        run: python -m unittest discover -s tests
+
+  app:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: python -m pip install -r requirements-desktop.txt
+      - name: Build the app
+        run: python -m PyInstaller --noconfirm packaging/clip-exporter.spec
+      - name: Check the packaged app
+        run: python scripts/check_packaged_app.py "dist/Multi-Exporter for Clip Studio Paint"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Multi-Exporter-for-Clip-Studio-Paint-windows
+          path: dist/Multi-Exporter for Clip Studio Paint
+          if-no-files-found: error
+          retention-days: 14
